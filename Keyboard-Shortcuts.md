@@ -2,10 +2,6 @@
 
 * **Ctrl+Shift+O** _Open Existing Vault_
 
-* **Ctrl+Q** _Quit_
-
-* **Ctrl+M** _Show/Hide Menubar_
-
 * **Ctrl+Shift+,** _Settings_
 
 ***
