@@ -4,7 +4,7 @@
 
 * **Ctrl+Shift+,** _Settings_
 
-***
+#
 
 * **Ctrl+Alt+O** _Open Vault Directory (Encrypted)_
 
@@ -16,7 +16,7 @@
 
 * **Del** _Delete Vault From List_
 
-***
+#
 
 * **Ctrl+U** _Unlock Selected Vault_
 
