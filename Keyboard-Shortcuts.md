@@ -4,6 +4,8 @@
 
 * **Ctrl+Shift+,** _Settings_
 
+* **Ctrl+M** _Show/Hide Menubar_
+
 #
 
 * **Ctrl+Alt+O** _Open Vault Directory (Encrypted)_
